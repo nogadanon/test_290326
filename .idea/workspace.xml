@@ -1,11 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="d4ef93e0-657e-46f9-b355-caa2fa772064" name="Changes" comment="" />
+    <list default="true" id="d4ef93e0-657e-46f9-b355-caa2fa772064" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/test_290326.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Question_1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Question_2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Question_3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Question_4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Question_5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 5
@@ -18,9 +36,22 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true"
+    "Python.Question_1.executor": "Run",
+    "Python.Question_2.executor": "Run",
+    "Python.Question_4.executor": "Run",
+    "Python.Question_5.executor": "Run",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/Noga/OneDrive - האחים מרגולין בע מ/שולחן העבודה/code/test_290326"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Noga\OneDrive - האחים מרגולין בע מ\שולחן העבודה\code\test_290326" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>

@@ -1,6 +1,10 @@
 import statistics
 
 def grades() -> str:
+    '''
+    Receives from the user at least 10 grades and returns the amount of grades entered, the average, and the maximum grade."
+    :return: the amount of grades entered, the average, and the maximum grade
+    '''
     grades = []
     while True:
         try:

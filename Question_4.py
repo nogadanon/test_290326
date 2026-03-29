@@ -6,7 +6,7 @@ def duplicates() -> None:
     '''
     words = []
     while True:
-        word = str(input('Enter a word: '))
+        word = str(input('Enter a word: ').lower())
         if word == 'quit':
             break
         words.append(word)

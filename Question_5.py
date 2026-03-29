@@ -1,5 +1,10 @@
 
 def most_common_word(story: tuple[str]) -> str:
+    '''
+    get short story and finds which word appears the most times.
+    :param story: tuple[str] of sentence
+    :return: the word that appears the most times and how many times it appears
+    '''
     words = []
     _max = 0
     max_word = None
@@ -16,8 +21,10 @@ def most_common_word(story: tuple[str]) -> str:
     return f'{max_word}\n{_max} tims'
 
 
+story = (
+    "The little fox saw the little bird and the little cat.",
+    "The fox was happy because the little bird sang, and the little cat jumped.",
+    "The little fox, the little bird, and the little cat became friends."
+)
 
-
-s = ("the Little fox saw.", "the fox was,")
-
-print(most_common_word(s))
+print(most_common_word(story))
